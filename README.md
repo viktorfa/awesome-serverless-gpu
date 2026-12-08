@@ -59,6 +59,9 @@ Flexible on-demand GPU providers
 
 ## Predefined models over API
 
+### Text generation
+- [KRX Lab](https://www.krxlab.com/models)
+
 ### Speech to text
 - [OpenAI](https://platform.openai.com/docs/models/whisper)
 - [Amazon](https://aws.amazon.com/transcribe/), [Azure](https://azure.microsoft.com/en-us/products/ai-services/speech-to-text), [Google](https://cloud.google.com/speech-to-text)
