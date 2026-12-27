@@ -19,6 +19,7 @@ True serverless inference
 - [Modelz.ai](https://modelz.ai/)
 - [Banana.dev](https://www.banana.dev/) (Shutting down March 31st 2024)
 - [Beam.cloud](https://www.beam.cloud/)
+- [Nodus Compute / open-vgpu](https://github.com/nodus-compute/open-vgpu) - Open-source Apache-2.0 zero-CUDA-header GPU virtualization shim + Kubernetes Device Plugin, plus Nodus AI compute execution with checkpointed recovery.
 - [Mystic.ai](https://www.mystic.ai/)
 - [Modal.com](https://modal.com/)
 - [Baseten.co](https://www.baseten.co/)
